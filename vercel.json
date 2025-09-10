@@ -1,0 +1,19 @@
+{
+    "builds": [
+      {
+        "src": "apps/web/package.json",
+        "use": "@vercel/next"
+      },
+      {
+        "src": "apps/Backend/package.json",
+        "use": "@vercel/node"
+      }
+    ],
+    "routes": [
+      {
+        "src": "/api/(.*)",
+        "dest": "apps/Backend/api/$1"
+      }
+    ]
+  }
+  

@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@theme {
+  /* Display & Headings */
+  --font-display: "Satoshi", "sans-serif";
+  --font-heading: "Poppins", "sans-serif";
+
+  /* Body Text */
+  --font-body: "Inter", "sans-serif";
+  --font-secondary: "Lato", "sans-serif";
+  --font-alt: "Roboto", "sans-serif";
+
+  /* Monospace */
+  --font-mono: "Fira Code", "monospace";
+  --font-code: "Source Code Pro", "monospace";
+
+  /* Serif */
+  --font-serif: "Merriweather", "serif";
+  --font-traditional: "Playfair Display", "serif";
+
+  /* UI & System Fonts */
+  --font-ui: "Arial", "sans-serif";
+  --font-system: "Segoe UI", "sans-serif";
+  --font-apple: "-apple-system", "BlinkMacSystemFont", "sans-serif";
+
+  /* Breakpoints */
+  --breakpoint-3xl: 1920px;
+  --breakpoint-2xl: 1536px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-md: 768px;
+  --breakpoint-sm: 640px;
+
+  /* Colors */
+  --color-avocado-100: oklch(0.99 0 0);
+  --color-avocado-200: oklch(0.98 0.04 113.22);
+  --color-avocado-300: oklch(0.94 0.11 115.03);
+  --color-avocado-400: oklch(0.92 0.19 114.08);
+  --color-avocado-500: oklch(0.84 0.18 117.33);
+  --color-avocado-600: oklch(0.53 0.12 118.34);
+
+  /* Easing */
+  --ease-fluid: cubic-bezier(0.3, 0, 0, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+}
